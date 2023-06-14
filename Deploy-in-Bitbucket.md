@@ -1,12 +1,12 @@
-_Note: Before performing these steps you should have already forked the git4jamfpro repository in Bitbucket. 😉_
+_Note: Charges may apply when running any Pipeline in Bitbucket. 😉_
 
 ## Configure Bitbucket Pipelines
-1. Navigate to your git4jamfpro repository in Bitbucket and go to "Repository Settings" in the left sidebar.
+1. Navigate to your forked git4jamfpro repository in Bitbucket and go to "Repository Settings" in the left sidebar.
 2. In the left sidebar, under the "Pipelines" heading, go to "Settings" and Enable Pipelines.
 3. This should enable Bitbucket Pipelines for the git4jamfpro repository using the sample bitbucket-pipelines.yml file.
 
 ## Configure Environmental Variables
-1. Navitage to your git4jamfpro repository in Bitbucket and go to "Repository Settings in the left sidebar.
+1. Navitage to your forked git4jamfpro repository in Bitbucket and go to "Repository Settings in the left sidebar.
 2. In the left sidebar, under the "Pipelines" heading, click "Repository variables".
 3. Create variables for the Jamf Pro URL(s), API User(s), and API Password(s). We **highly recommend** securing any API Passwords with the "Secured" checkbox.
 

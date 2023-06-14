@@ -1,4 +1,4 @@
-_Note: Before performing these steps you should have already forked the git4jamfpro repository to your CircleCI connected source control._
+_Note: Before performing these steps you should have already forked the git4jamfpro repository to your CircleCI connected source control. 😉_
 
 1. Click the "Projects" menu in the left sidebar of CircleCI, find the "git4jamfpro" repo, and click "Set Up Project."
 2. In the "Select your config.yml file" dialog choose the "Fastest" option (which uses our sample config.yml config file) and click "Set Up Project". 

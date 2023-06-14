@@ -2,9 +2,16 @@
 
 git4jamfpro was designed to be ran from a CI/CD platform in an automated fashion. However, you can run the git4jamfpro.sh script in Terminal as well with exactly the same results (just less magic).
 
-When you clone the git4jamfpro repository down, the first thing you'd likely do is [download the scripts and Extension Attributes](https://github.com/alectrona/git4jamfpro/wiki/Download-Scripts-and-EAs) from your template Jamf Pro server. This will populate the "scripts" and "extension_attributes" directories in your local git4jamfpro repository. You can also test with the included sample scripts and Extension Attributes.
+## Source Control is Required
+git4jamfpro determines what it uploads to Jamf Pro based on the changes made between your last two commits. This means that source control is a required component of git4jamfpro. A pipeline (if configured correctly for git4jamfpro) will automatically run when a commit to your master branch occurs. What happens next is git4jamfpro determines the scripts or extension attributes that changed between the last two commits and those are the items that are uploaded to your Jamf Pro server.
 
-At this point you'd probably add/commit/push those changes to your forked git4jamfpro repository in source control so you have a replica of the scripts and extension attributes from your template Jamf Pro server in your source control.
+So can you run from Terminal? Absolutely. You will, however, still need to properly commit your changes to source control before you can push those changes to Jamf Pro with git4jamfpro even if you want to run manually from Terminal.
+
+When you clone the git4jamfpro repository down, the first thing you'd likely do is [download the scripts and Extension Attributes](https://github.com/alectrona/git4jamfpro/wiki/Download-Scripts-and-EAs) from your template Jamf Pro server. This will populate the "scripts" and "extension_attributes" directories in your local git4jamfpro repository.
+
+Next, you'd add/commit/push those changes to your forked git4jamfpro repository in source control so you have a replica of the scripts and extension attributes from your template Jamf Pro server in your source control.
+
+Alternatively, you can test git4jamfpro with the included sample scripts and Extension Attributes.
 
 ## Pushing a Changed Script to Jamf Pro
 

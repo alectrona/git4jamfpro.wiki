@@ -1,6 +1,6 @@
-## Configure the GitHub Action
-
 _Note: Charges may apply when running any GitHub Action. 😉_
+
+## Configure the GitHub Action
 
 1. In your forked git4jamfpro repository click to "Settings" in the top navigation bar.
 2. Click "Actions" > "General" in the left sidebar and ensure one of the "Allow actions..." options are selected under "Actions permissions".

@@ -1,9 +1,10 @@
+_Note: Charges may apply when running any CircleCi Pipeline. 😉_
+
 ## Configure the CircleCI Project
 
-_Note: Before performing these steps you should have already forked the git4jamfpro repository to your CircleCI connected source control. 😉_
-
-1. Click the "Projects" menu in the left sidebar of CircleCI, find the "git4jamfpro" repo, and click "Set Up Project."
-2. In the "Select your config.yml file" dialog choose the "Fastest" option (which uses our sample config.yml config file) and click "Set Up Project".
+1. Fork the git4jamfpro repository to your CircleCI connected source control.
+2. Click the "Projects" menu in the left sidebar of CircleCI, find the "git4jamfpro" repo, and click "Set Up Project."
+3. In the "Select your config.yml file" dialog choose the "Fastest" option (which uses our sample config.yml config file) and click "Set Up Project".
 
 ## Configure Environmental Variables
 1. In your git4jamfpro project, click "Project Settings" in the upper right.

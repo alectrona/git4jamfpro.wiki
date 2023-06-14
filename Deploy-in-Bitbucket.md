@@ -1,4 +1,4 @@
-_Note: Charges may apply when running **any** Pipeline in Bitbucket. 😉_
+_Note: Charges may apply when running any Pipeline in Bitbucket. 😉_
 
 ## Configure Bitbucket Pipelines
 1. Navigate to your forked git4jamfpro repository in Bitbucket and go to "Repository Settings" in the left sidebar.

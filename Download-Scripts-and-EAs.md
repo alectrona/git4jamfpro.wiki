@@ -15,6 +15,8 @@ Download both scripts and extension attributes:
 ./git4jamfpro.sh --url <JAMF_PRO_URL> --username <API_USER> --password <API_PASS> --download-scripts --download-eas
 ```
 
+## Limit Concurrent Downloads
+
 Download all scripts with a limit of 5 downloads at a time (for those with low resource on-prem Jamf Pro servers):
 
 ```

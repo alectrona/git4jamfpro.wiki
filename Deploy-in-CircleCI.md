@@ -1,7 +1,20 @@
+## Configure the CircleCI Project
+
 _Note: Before performing these steps you should have already forked the git4jamfpro repository to your CircleCI connected source control. 😉_
 
 1. Click the "Projects" menu in the left sidebar of CircleCI, find the "git4jamfpro" repo, and click "Set Up Project."
-2. In the "Select your config.yml file" dialog choose the "Fastest" option (which uses our sample config.yml config file) and click "Set Up Project". 
-3. The project should be created, now click "Project Settings" in the upper right.
-4. Click "Environment Variables" in the left sidebar to set up all the environmental variables necessary for Jamf Pro URLs, API Users, and API Passwords. These will be the variables passed after the `--url`, `--username`, and `--password` options in the git4jamfpro.sh command(s) in your config.yml file.
-5. The sample config.yml file is configured to show you how to push changes to two Jamf Pro servers. You will modify this for your number of Jamf Pro servers.
+2. In the "Select your config.yml file" dialog choose the "Fastest" option (which uses our sample config.yml config file) and click "Set Up Project".
+
+## Configure Environmental Variables
+1. In your git4jamfpro project, click "Project Settings" in the upper right.
+2. Click "Environment Variables" in the left sidebar.
+3. Create variables for the Jamf Pro URL(s), API User(s), and API Password(s). All Environmental Variables created in CircleCI are secured by default and obfuscated in the job output.
+
+## Complete the Project
+The sample config.yml config file is configured to show you how to push changes to two Jamf Pro servers. You can modify this for your number of Jamf Pro servers replacing the placeholder variables after the `--url`, `--username`, and `--password` options with the variable names you previously created.
+
+You can now pull down the latest changes to your git4jamfpro repository in Terminal:
+
+```git pull```
+
+Now, if you make changes to your scripts locally, you can commit/push those changes back to source control and your CircleCI Project should run and automatically update those changed scripts in your Jamf Pro server(s).

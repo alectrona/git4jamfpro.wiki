@@ -1,4 +1,6 @@
-# Deploy in CircleCI
+# Deploying in your CI/CD
+
+## Deploy in CircleCI
 
 1. Click the "Projects" menu in the left sidebar of CircleCI, find the "git4jamfpro" repo, and click "Set Up Project."
 2. In the "Select your config.yml file" dialog choose the "Fastest" option (which uses our sample config.yml config file) and click "Set Up Project". 

@@ -50,5 +50,13 @@ git push
 ./git4jamfpro.sh --url <JAMF_PRO_URL> --username <API_USER> --password <API_PASS> --push-changes-to-jamf-pro --backup-updated
 ```
 
+## Required Permissions
+
+The Jamf Pro user that use with git4jamfpro must have the below permissions.
+| Jamf Pro Server Objects | Create | Read | Update | Delete |
+| ---------- | ------ | ---- | ------ | ------ |
+| Computer Extension Attributes	| ✓ | ✓ | ✓ |  |
+| Scripts	| ✓ | ✓ | ✓ |  |
+
 ## Dry Run
 You can optionally add the `--dry-run` flag to simulate the process and see what could have been. 😛
